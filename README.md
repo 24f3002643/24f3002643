@@ -1,15 +1,8 @@
 # Hi, I'm Ankit Kumar Prajapati
 
 Computer Science undergraduate pursuing:
-- B.Tech in Computer Science and Engineering at BIT Sindri  
-- BS in Data Science and Applications at IIT Madras  
-
----
-
-## Education
-
-- **B.Tech CSE** — Birsa Institute of Technology, Sindri (2024–2028)  
-- **BS Data Science & Applications** — IIT Madras (2024–2028)
+- B.Tech in Computer Science and Engineering @ BIT Sindri '28  
+- BS in Data Science and Applications @ IIT Madras
 
 ---
 
