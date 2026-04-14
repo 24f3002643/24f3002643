@@ -15,12 +15,12 @@ Computer Science undergraduate pursuing:
 
 ## Tech Stack
 
-**Languages:** Java · Python · C · SQL  
-**Libraries:** NumPy · Pandas · Matplotlib · Seaborn  
-**Backend:** Flask · Flask-RESTful · SQLAlchemy · REST APIs  
-**Frontend:** HTML · CSS · Bootstrap  
-**Databases:** SQLite · PostgreSQL  
-**Tools:** Git · Jupyter Notebook · Google Colab · VS Code  
+- **Languages:** Java · Python · C · SQL  
+- **Libraries:** NumPy · Pandas · Matplotlib · Seaborn  
+- **Backend:** Flask · Flask-RESTful · SQLAlchemy · REST APIs  
+- **Frontend:** HTML · CSS · Bootstrap  
+- **Databases:** SQLite · PostgreSQL  
+- **Tools:** Git · Jupyter Notebook · Google Colab · VS Code  
 
 ---
 
